@@ -24,6 +24,6 @@ and do something better with your time than reading my site!
 
 ## Posts:
 
-- [Plato, Meno](books/Plato_Meno.md)
-- [Aeschylus, Oresteia Trilogy](books/Aeschyls_Oresteia.md)
-- [Plato, Gorgias](books/Plato_Gorgias.md)
+- [*Meno* - Plato](books/Plato_Meno.md)
+- [*Oresteia Trilogy* - Aeschylus](books/Aeschylus_Oresteia.md)
+- [*Gorgias* - Plato](books/Plato_Gorgias.md)
