@@ -23,3 +23,6 @@ don't want to do that because you are dirtying your soul for the afterlife and
 you will have to be purified. In Christianity there is that undercurrent of
 divine punishment after death, those who are injust in life will face punishment
 for their deeds. Plato seems to believe that.
+
+Overall, this dialog merits a revisit when I can give the time and spend some
+time with a notebook and the text.
