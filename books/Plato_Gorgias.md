@@ -1,0 +1,3 @@
+# Gorgias
+## Plato
+## Read Sometime 
