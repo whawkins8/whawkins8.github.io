@@ -22,7 +22,8 @@ Like I said, these two reasons are very boring and not likely to inspire you to
 read what I have here! Inspiring you to continue is not my goal, turn back now,
 and do something better with your time than reading my site!
 
-If you want to get in touch with me, send a message to `william (dot) r (dot)
-hawkins (at) outlook (dot) (common website ending)`
+## Posts:
 
-
+- [Plato, Meno](books/Plato_Meno.md)
+- [Aeschylus, Oresteia Trilogy](books/Aeschyls_Oresteia.md)
+- [Plato, Gorgias](books/Plato_Gorgias.md)
