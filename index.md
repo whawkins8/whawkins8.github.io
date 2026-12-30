@@ -27,3 +27,4 @@ and do something better with your time than reading my site!
 - [*Meno* - Plato](books/Plato_Meno.md)
 - [*Oresteia Trilogy* - Aeschylus](books/Aeschylus_Oresteia.md)
 - [*Gorgias* - Plato](books/Plato_Gorgias.md)
+- [*Lycurgus* - Plutarch](books/Plutarch_LycurgusSolon.md)
